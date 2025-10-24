@@ -24,7 +24,7 @@ const database = {
     return db.gameConfig.add(gameConfig);
   },
   async getGameConfig(game: string) {
-    return db.gameConfig.where('game', game).toArray();
+    return db.gameConfig.where('game').equals(game).toArray();
   },
   async getAllGameConfigs() {
     return db.gameConfig.toArray();
